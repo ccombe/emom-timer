@@ -3,11 +3,11 @@
 NODE_ENV = "development"
 
 [tools]
-# Node.js - pinned to v24 (LTS)
-node = "24"
+# Node.js - pinned to current LTS
+node = "26"
 
-# pnpm - latest version
-pnpm = "11.9.0"
+# pnpm - keep in sync with packageManager in package.json
+pnpm = "11.22.0"
 
 [tasks.install]
 description = "Install project dependencies"
